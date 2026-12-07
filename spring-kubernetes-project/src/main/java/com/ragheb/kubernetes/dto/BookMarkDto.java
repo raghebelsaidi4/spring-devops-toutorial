@@ -2,34 +2,23 @@ package com.ragheb.kubernetes.dto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.ragheb.kubernetes.entity.BookMarker;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
+import lombok.extern.java.Log;
 import org.springframework.data.domain.Page;
 
+import java.time.Instant;
 import java.util.List;
 
 @Setter
 @Getter
+@NoArgsConstructor
+@AllArgsConstructor
 public class BookMarkDto {
-    private List<BookMarker> data;
-    private long totalElements;
-    private int totalPages;
-    private int currentPage;
-    @JsonProperty("isFirst")
-    private boolean isFirst;
-    @JsonProperty("isLast")
-    private boolean isLast;
-    private boolean hasNext;
-    private boolean hasPrevious;
-
-    public BookMarkDto(Page<BookMarker> page) {
-        this.setData(page.getContent());
-        this.setTotalElements(page.getTotalElements());
-        this.setTotalPages(page.getTotalPages());
-        this.setCurrentPage(page.getNumber() + 1);
-        this.setFirst(page.isFirst());
-        this.setLast(page.isLast());
-        this.setHasNext(page.hasNext());
-        this.setHasPrevious(page.hasPrevious());
-    }
+    private Long id;
+    private String title;
+    private String url;
+    private Instant createdAt;
 }
