@@ -1,0 +1,10 @@
+### GET request to example server
+POST http://localhost:8080/api/v1/employees/search/advanced?page=0&size=2&sortBy=salary&direction=DESC
+Content-Type: application/json
+
+{
+  "department": "IT",
+  "active": true,
+  "minSalary": 15000
+}
+###

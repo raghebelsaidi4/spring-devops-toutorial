@@ -5,6 +5,9 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/spring-kubernetes-project/pom.xml" />
+        <option value="$PROJECT_DIR$/elasticsearch-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/elasticsearch/Product Search Service/pom.xml" />
+        <option value="$PROJECT_DIR$/elasticsearch/lab-1/pom.xml" />
       </list>
     </option>
   </component>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="DataSourcePerFileMappings">
-    <file url="file://$PROJECT_DIR$/spring-kubernetes-project/src/main/resources/db/migration/mysql/V1__create__bookmarks__table.sql" value="16d8bae2-5023-4d2b-9df4-53c2653542fb" />
-    <file url="file://$PROJECT_DIR$/spring-kubernetes-project/src/main/resources/db/migration/mysql/V2__insert__sample__data.sql" value="16d8bae2-5023-4d2b-9df4-53c2653542fb" />
-  </component>
-</project>

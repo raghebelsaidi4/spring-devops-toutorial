@@ -1,0 +1,23 @@
+### GET request to example server
+PUT http://localhost:8080/api/v1/employees/101
+Content-Type: application/json
+
+{
+  "id": "200",
+  "employeeId": 200,
+  "firstName": "Ragheb",
+  "lastName": "Ahmed",
+  "email": "ragheb@company.com",
+  "age": 24,
+  "department": "CS",
+  "salary": 20000,
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Elasticsearch",
+    "Microservices"
+  ],
+  "hireDate": "2026-05-15",
+  "active": true
+}
+###

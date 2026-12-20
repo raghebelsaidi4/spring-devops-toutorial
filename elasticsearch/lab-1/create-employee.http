@@ -1,0 +1,24 @@
+### POST request to create employee
+POST http://localhost:8080/api/v1/employees
+Content-Type: application/json
+
+{
+  "id": "101",
+  "employeeId": 101,
+  "firstName": "Mohamed",
+  "lastName": "Ahmed",
+  "email": "mohamed@company.com",
+  "age": 27,
+  "department": "IT",
+  "salary": 16000,
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Elasticsearch"
+  ],
+  "hireDate": "2024-05-15",
+  "active": true
+}
+
+
+###
