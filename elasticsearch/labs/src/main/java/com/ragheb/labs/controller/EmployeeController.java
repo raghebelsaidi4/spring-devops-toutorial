@@ -66,4 +66,41 @@ public class EmployeeController {
                 direction
         );
     }
+
+    @GetMapping("/search/multi-field")
+    public SearchHits<Employee> multiFieldSearch(@RequestParam String keyword) {
+        return search.multiFieldSearch(keyword);
+    }
+
+    @GetMapping("/search/fuzzy")
+    public SearchHits<Employee> fuzzySearch(@RequestParam String keyword) {
+        return search.fuzzySearch(keyword);
+    }
+
+    @GetMapping("/search/highlight")
+    public SearchHits<Employee> searchWithHighlight(@RequestParam String keyword) {
+        return search.searchWithHighlight(keyword);
+    }
+
+    @GetMapping("/search/boost")
+    public SearchHits<Employee> searchWithBoosting(@RequestParam String keyword) {
+        return search.searchWithBoosting(keyword);
+    }
+
+    @GetMapping("/search/combined")
+    public SearchHits<Employee> combinedAdvancedSearch(
+            @RequestParam String keyword,
+            @RequestParam(required = false) Integer minAge,
+            @RequestParam(required = false) Integer maxAge,
+            @RequestParam(required = false) Double minSalary,
+            @RequestParam(required = false) Boolean active
+    ) {
+        return search.combinedAdvancedSearch(
+                keyword,
+                minAge,
+                maxAge,
+                minSalary,
+                active
+        );
+    }
 }

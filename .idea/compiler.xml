@@ -15,7 +15,7 @@
         </processorPath>
         <module name="spring-kubernetes-project" />
       </profile>
-      <profile name="Annotation profile for lab-1" enabled="true">
+      <profile name="Annotation profile for lab-01" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
@@ -23,13 +23,24 @@
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
         <module name="product-search-service" />
-        <module name="lab-1" />
+        <module name="lab-01" />
+      </profile>
+      <profile name="Annotation profile for lab-1" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="labs" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
-      <module name="lab-1" options="-parameters" />
+      <module name="lab-01" options="-parameters" />
+      <module name="labs" options="-parameters" />
       <module name="product-search-service" options="-parameters" />
       <module name="spring-kubernetes-project" options="-parameters" />
     </option>

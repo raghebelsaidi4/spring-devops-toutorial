@@ -1,0 +1,11 @@
+### GET request to fuzzy search
+GET http://localhost:8080/api/v1/employees/search/fuzzy?keyword=Java
+###
+
+### GET request to fuzzy search
+GET http://localhost:8080/api/v1/employees/search/fuzzy?keyword=Jvaa
+###
+
+### GET request to fuzzy search
+GET http://localhost:8080/api/v1/employees/search/fuzzy?keyword=Elastcsearch
+###
