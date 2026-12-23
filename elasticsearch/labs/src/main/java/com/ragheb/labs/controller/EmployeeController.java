@@ -9,6 +9,8 @@ import org.springframework.data.elasticsearch.core.SearchHits;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.Map;
+
 @RequiredArgsConstructor
 @RestController
 @RequestMapping("/api/v1/employees")
@@ -102,5 +104,35 @@ public class EmployeeController {
                 minSalary,
                 active
         );
+    }
+
+    @GetMapping("/analytics/departments")
+    public SearchHits<Employee> getEmployeesPerDepartment() {
+        return search.getEmployeesPerDepartment();
+    }
+
+    @GetMapping("/analytics/departments/statistics")
+    public Map<String, Long> getDepartmentStatistics() {
+        return search.getDepartmentStatistics();
+    }
+
+    @GetMapping("/analytics/average-salary")
+    public Double getAverageSalary() {
+        return search.getAverageSalary();
+    }
+
+    @GetMapping("/analytics/salary-range")
+    public Map<String, Double> getSalaryStatistics() {
+        return search.getSalaryStatistics();
+    }
+
+    @GetMapping("/analytics/hiring-trends")
+    public Map<String, Long> getEmployeesPerMonth() {
+        return search.getEmployeesPerMonth();
+    }
+
+    @GetMapping("/analytics/departments/salary-statistics")
+    public Map<String, Map<String, Double>> getDepartmentSalaryStatistics() {
+        return search.getDepartmentSalaryStatistics();
     }
 }

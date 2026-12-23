@@ -1,0 +1,3 @@
+### GET request to salary-statistics
+GET http://localhost:8080/api/v1/employees/analytics/departments/salary-statistics
+###
